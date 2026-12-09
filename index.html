@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff7fb">
+  <title>Lulastudy — Teman Belajar Kamu</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">L</span><span>Lula<span class="pink">study</span></span></a>
+    <span class="tagline">little steps, big dreams ✨</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">YOUR COZY STUDY SPACE</p>
+        <h1>Hai, pejuang mimpi! <span>🌷</span></h1>
+        <p class="sub">Belajar pelan-pelan juga tetap sebuah kemajuan.</p>
+      </div>
+      <div class="lula" aria-label="Maskot Lula" role="img">
+        <div class="hair"></div><div class="face"><i class="eye left"></i><i class="eye right"></i><i class="blush left"></i><i class="blush right"></i><i class="mouth"></i></div>
+        <div class="bow">✿</div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <article class="stat"><span>🌸</span><div><strong id="doneCount">0</strong><small>Tugas selesai</small></div></article>
+      <article class="stat"><span>📚</span><div><strong id="taskCount">0</strong><small>Target belajar</small></div></article>
+      <article class="stat"><span>⏳</span><div><strong id="minutes">25</strong><small>Menit fokus</small></div></article>
+    </section>
+
+    <div class="columns">
+      <section class="panel">
+        <div class="section-heading"><div><p class="eyebrow">STUDY PLANNER</p><h2>Target hari ini</h2></div><span>📝</span></div>
+        <form id="taskForm" class="task-form">
+          <input id="taskInput" type="text" maxlength="90" placeholder="Tulis target belajarmu..." aria-label="Target belajar" required>
+          <button type="submit">Tambah</button>
+        </form>
+        <ul id="taskList" class="task-list"></ul>
+        <p id="emptyState" class="empty">Belum ada target. Tambahkan satu hal kecil dulu ya 💗</p>
+      </section>
+
+      <section class="panel timer-panel">
+        <div class="section-heading"><div><p class="eyebrow">FOCUS TIME</p><h2>Waktu fokus</h2></div><span>☁️</span></div>
+        <div class="timer" id="timer">25:00</div>
+        <p class="timer-note">Satu langkah kecil, satu sesi fokus.</p>
+        <div class="timer-actions"><button id="startTimer">Mulai</button><button id="resetTimer" class="secondary">Ulang</button></div>
+      </section>
+    </div>
+    <footer>Made with ♡ by Lulastudy · Kamu hebat sudah berusaha hari ini.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
